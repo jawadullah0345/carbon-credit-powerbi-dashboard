@@ -38,9 +38,9 @@ Power BI, DAX, Power Query, Excel
 | `images/` | Dashboard screenshots |
 
 ## Key Insights
-- [Insight 1 from your refreshed dashboard]
-- [Insight 2]
-- [Insight 3]
+- 79.8% of issued credits have been retired (597,378 of 749,042 VCUs), leaving 151,664 pending.
+- Demo Forest Project A accounts for about 33% of total annual CO2e reduction (3.73M of 11.4M tCO2e).
+- 3 of 6 projects (A, B and E) are rated high risk and should be reviewed first.
 
 ## Author
 **Jawad Ullah**, Data Analyst
